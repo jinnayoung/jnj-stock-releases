@@ -4,7 +4,7 @@
 
 ## 설치
 
-[최신 버전 받기 (Releases)](https://github.com/jinnayoung/jnj-stock-releases/releases/latest)
+**[다운로드 페이지](https://jinnayoung.github.io/jnj-stock-releases/)** — 내 컴퓨터에 맞는 설치 파일을 바로 받을 수 있습니다. · [최신 버전 받기 (Releases)](https://github.com/jinnayoung/jnj-stock-releases/releases/latest)
 
 | OS | 파일 |
 |---|---|
